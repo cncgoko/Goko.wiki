@@ -1,0 +1,1 @@
+Documentation is available at [docs.goko.fr](http://docs.goko.fr/)
